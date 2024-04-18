@@ -1,0 +1,51 @@
+## Getting Started
+
+[What is RC](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/What-Is-Recurrent-Complex)\
+[Basic Concepts & Compatibility](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Basic-Concepts-&-Compatibility)\
+[Building A Structure](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Building-A-Structure)\
+[Structure GUI Basics](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Structure-GUI-Basics)\
+[Using RC As A Utility](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Using-RC-As-A-Utility)\
+[Config](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Config)
+
+## Items & Blocks
+
+[Items & Blocks](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Items-&-Blocks)
+
+## Basics
+
+[GUI In Depth](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/GUI-In-Depth)\
+[Managing Structure Files](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Managing-Structure-Files)\
+[Chests & Loot Generation](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Chests-&-Loot-Generation)\
+[Expressions & Generation Logic](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Expressions-&-Generation-Logic)\
+[Building A Structure In Depth](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Building-A-Structure-In-Depth)\
+[Commands](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Commands)
+
+## Advanced
+
+[Structure Types](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Structure-Types)\
+[Structure Script Block](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Structure-Script-Block)\
+[Making A Maze](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Making-A-Maze)\
+[Making A Town](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Making-A-Town)\
+[Dynamic Structures](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Dynamic-Structures)\
+[Advanced Maze Rules](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Advanced-Maze-Rules)\
+[Custom Generation Categories](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Custom-Generation-Categories)\
+[Terrain Blending](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Terrain-Blending)\
+[Spawn Structures](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Spawn-Structures)\
+[Transformers](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Transformers)\
+[World Scripts](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/World-Scripts)\
+[Performance Through Dynamic Structures](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Performance-Through-Dynamic-Structures)\
+[Custom NPC Through RC](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Custom-NPC-Through-RC)
+
+## Examples
+
+[Basic Structure]()\
+[Trees]()\
+[Natural Terrain Features]()\
+[Floating Structure]()\
+[Underground Structure]()\
+[Spawn Structure]()\
+[Static Structure]()\
+[Maze]()\
+[Town]()\
+[Dynamic structures: Castle, Space Station, Floating Islands]()\
+[NPC In Structures]()
