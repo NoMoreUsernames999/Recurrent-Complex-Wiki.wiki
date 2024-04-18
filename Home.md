@@ -3,7 +3,7 @@
 ## Getting Started
 
 [What is RC](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/What-Is-Recurrent-Complex)\
-[Basic Concepts & Compatibility](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Basic-Concepts-&-Compatibility)\
+[Intro & Basics](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Basic-Concepts-&-Compatibility)\
 [Building A Structure](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Building-A-Structure)\
 [Structure GUI Basics](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Structure-GUI-Basics)\
 [Using RC As A Utility](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Using-RC-As-A-Utility)\
