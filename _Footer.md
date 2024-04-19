@@ -1,0 +1,1 @@
+All pages in this wiki assume you understand all the things covered in the [Introduction](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Intro-&-Basics) section. Pages which rely on additional knowledge outside of this section will list it in the "prerequisites" of that page.
