@@ -26,7 +26,8 @@ The generation types are:
 * **Structure List:** Adds the structures to a list for the structure script block to use.
 * **Vanilla Decoration:** Used to replace vanilla decorations on generation, such as trees, giant mushrooms, mineshafts, etc.
 
-The other generation types are covered in [Structure Types](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Structure-Types). This page will go over the basics of the "natural" type only, the one used for most structures.\
+The other generation types are covered in [Structure Types](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Structure-Types). This page will go over the basics of the "natural" type only, the one used for most structures.
+
 To edit the rules of a generation type, click on it from the active list after adding it. In this case, we'll be entering the "natural" type window.\
 <img src="https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/blob/main/images/natural_window.png" alt="Natural window" width="640" height="360">\
 The options in this window include:
