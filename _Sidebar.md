@@ -13,7 +13,6 @@
 
 ## Basics
 
-[GUI In Depth](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/GUI-In-Depth)\
 [Managing Structure Files](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Managing-Structure-Files)\
 [Chests & Loot Generation](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Chests-&-Loot-Generation)\
 [Expressions & Generation Logic](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Expressions-&-Generation-Logic)\
