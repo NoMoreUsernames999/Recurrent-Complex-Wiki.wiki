@@ -1,3 +1,5 @@
+## [Index](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki)
+
 ## Getting Started
 
 [What is RC](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/What-Is-Recurrent-Complex)\
