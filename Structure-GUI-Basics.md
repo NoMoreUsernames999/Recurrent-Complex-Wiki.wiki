@@ -12,7 +12,7 @@ The root window conists of:
 * **Generation:** This window opens all further windows for rule sets and structure customization, covered further below, and in full detail later.
 * **Transformers:** This is an advanced feature window that is covered in [Transformers](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Transformers).
 * **Meta Data:** This window allows you to add info to a structure, such as the author's name and any comments you may want to add about it. Useful for large projects in crediting different builders for their contributions. 
-* **Local Toggles:** This is an advanced feature covered in [GUI In Depth](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/GUI-In-Depth).
+* **Local Toggles:** This is an advanced feature covered in [WIP]().
 
  # Generation Basics
 
@@ -31,14 +31,14 @@ To edit the rules of a generation type, click on it from the active list after a
 <img src="https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/blob/main/images/natural_window.png" alt="Natural window" width="640" height="360">\
 The options in this window include:
 * **Generation ID:** The internal ID used to identify the structure. This is automatically generated and, generally, **should not be manually edited.**
-* **Category:** Determines the generation category the structure is added to, aka its generation frequency. It determines, roughly, the spacing separation enforced on the structure. This is covered in more detail in [Building A Structure In Depth](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Building-A-Structure-In-Depth).
+* **Category:** Determines the generation category the structure is added to, aka its generation frequency. It determines, roughly, the spacing separation enforced on the structure.
 * **Weight:** Determines the weighted chance of generating this structure compared to other structures within the chosen **category**. Select the button to the right to switch between D (default) and C (custom).
 * **Placer:** Determines how the structure is placed in world, and the conditions under which it is allowed to generate at a given location.
 * **Biomes:** Determines which biomes the structure can spawn in, based on expressions.
 * **Dimensions:** Determines which dimensions the structure can spawn in, based on expressions.
-* **Limitations:** Determines limitation rules. Currently only has 1 type, "max occurrences," which determines how many times the structure can spawn per dimension. This will make the structure extremely rare and it's recommended you implement methods for making locating them easier (covered in detail in [Building A Structure In Depth](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Building-A-Structure-In-Depth).  
+* **Limitations:** Determines limitation rules. Currently only has 1 type, "max occurrences," which determines how many times the structure can spawn per dimension. This will make the structure extremely rare and it's recommended you implement methods for making locating them easier.  
 
-These sections will be covered in depth in [GUI In Depth](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/GUI-In-Depth). For now I'll cover some basic customization options and rules:
+These sections will be covered in depth in [Building A Structure In Depth](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Building-A-Structure-In-Depth). For now I'll cover some basic customization options and rules:
 
 ## Placer
 
@@ -54,6 +54,4 @@ The options in this window include:
 The biome and dimension windows are essentially identical. They are used to determine which biomes and dimensions the structure can spawn in.\
 <img src="https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/blob/main/images/biome_window.png" alt="Biome window" width="640" height="360">\
 There are several presets which have default entries you can apply, or you can clear them and edit your own. The edit window has a single text box for expressions and a slider for weight, which determines the chance of the expression being evaluated vs any other expressions you have added. E.g this can be used to have a rule which allows the structure to generate in plains biomes with a weight of 0.5. This would allow the structure to generate in plains only 50% of the time.\
-For now, we'll use an example of a simple single entry matcher. `id=entry`, where "entry" is a biome or dimension ID, depending on which window you're in. E.g `id=forest` and `id=0` would allow the structure to only spawn in the forest biome, and only within the overworld dimension. You can also specify a namespace for the biome with `minecraft:forest` if another mod happens to add a biome with the same name.  
-
-Congrats, you've learned the basics of the Structure GUI. You can find a full explanation of all GUI features [here](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/GUI-In-Depth) after you've finished the Getting Started section.  
+For now, we'll use an example of a simple single entry matcher. `id=entry`, where "entry" is a biome or dimension ID, depending on which window you're in. E.g `id=forest` and `id=0` would allow the structure to only spawn in the forest biome, and only within the overworld dimension. You can also specify a namespace for the biome with `minecraft:forest` if another mod happens to add a biome with the same name.    
