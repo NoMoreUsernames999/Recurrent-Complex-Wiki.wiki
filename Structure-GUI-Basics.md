@@ -32,7 +32,7 @@ To edit the rules of a generation type, click on it from the active list after a
 The options in this window include:
 * **Generation ID:** The internal ID used to identify the structure. This is automatically generated and, generally, **should not be manually edited.**
 * **Category:** Determines the generation category the structure is added to, aka its generation frequency. It determines, roughly, the spacing separation enforced on the structure. This is covered in more detail in [Building A Structure In Depth](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Building-A-Structure-In-Depth).
-* **Weight:** Determines the weighted chance of generating for structures within the chosen **category**. Select the button to the right to switch between D (default) and C (custom).
+* **Weight:** Determines the weighted chance of generating this structure compared to other structures within the chosen **category**. Select the button to the right to switch between D (default) and C (custom).
 * **Placer:** Determines how the structure is placed in world, and the conditions under which it is allowed to generate at a given location.
 * **Biomes:** Determines which biomes the structure can spawn in, based on expressions.
 * **Dimensions:** Determines which dimensions the structure can spawn in, based on expressions.
