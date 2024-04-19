@@ -84,11 +84,25 @@ An environment expression defines if a certain environment matches the given cri
 * **gen.a** - Followed by a structure generation info expression variable (of the generation info currently in use).
 * **variable.a** - Returns the value of one of the [local variables (WIP)]() declared for the structure.
 
-[Examples]()
+Examples can be found in [Transformers]().
 
-# Generation Info Expressions (WIP)
+### Generation Info Expressions (WIP)
 
 
-# Registry Expressions (WIP)
+### Registry Expressions (WIP)
+
+# Examples
+
+### Dependency Examples
+
+### Biome Examples
+
+### Dimension Examples
+
+### Block Examples
+
+### Positioned Block Examples
+
+### IF ELSE Statements
 
  
