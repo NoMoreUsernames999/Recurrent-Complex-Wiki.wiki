@@ -4,7 +4,7 @@ The structure GUI is where you will be doing all of your rules editing, and can 
 The root window is the first window you get. Be careful not to exit this window while editing, as you will lose any unsaved work!\
 <img src="https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/blob/main/images/root_window.png" alt="Root window" width="640" height="360">\
 The root window conists of:
-* **StructureID:** The unique name of the structure.
+* **StructureID:** The unique name of the structure. This will be the name used in commands targeting the structure, and the name of the generated file.
 * **Save Location:** The save destination. Structures in the "active" folder will actively generate in worlds, and ones in the "inactive" folder will be disabled. The "world" version folders are covered later in [Managing Structure Files](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Managing-Structure-Files).
 * **Rotatable:** Whether or not the structure will choose a random direction to face when generating. Generally you'll want this enabled unless using modded blocks, some of which don't support this feature (e.g HBM NTM doors). You'll need to test your structure for mod compatibility.
 * **Mirrorable:** This controls whether the structure can be "flipped" across its vertical axis to produce a mirror image. This improves the feeling of "randomness" by further increasing the number of unique layouts a structure can have, and is most often used for natural terrain structures. For ones using modded blocks, it's usually better to keep this off. You'll need to test for mod compatibility. 
