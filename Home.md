@@ -44,10 +44,17 @@
 [Natural Terrain Features]()\
 [Floating Structure]()\
 [Underground Structure]()\
+[Underwater Floating Structure]()\
+[Ocean Floor Structure]()\
+[Under Ocean Floor Structure]()\
+[Cave Floor Structure]()\
+[Cave Ceiling Structure]()\
+[Patterned Structures]()\
 [Spawn Structure]()\
 [Static Structure]()\
-[Maze]()\
-[Town]()\
+[Structure Spawn Count Limit]()\
+[Mazes]()\
+[Towns]()\
 [Dynamic structures: Castle, Space Station, Floating Islands]()\
 [NPC In Structures]()
 
