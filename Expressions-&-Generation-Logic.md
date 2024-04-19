@@ -13,7 +13,7 @@ Note: Algebraic variables (a, b, c, etc) will be used to represent values you wo
 * **a ?? b :: c** - IF ELSE. If a is true, return b, else return c.
 * **(a)** - Parentheses. Groups variables and validates it (like in normal algebra).
 
-IF statement [Examples]().
+IF statement [Examples](#if-else-statements).
 
 #### Global Variables
 
