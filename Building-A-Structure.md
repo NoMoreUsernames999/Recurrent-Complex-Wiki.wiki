@@ -10,4 +10,6 @@ For now, choose "inactive" as the save location and select "save." The GUI will 
 
 Once a structure file is created, its rules can be edited at any time using the `/#edit structureName` command, which supports tab completion. All commands from this mod use the prefix `/#`, and the export and edit commands are your two main tools. Whenever a reference is made to exporting or editing a structure, it is referring to these commands.\
 If you want to edit the structure itself and not its generation rules, then you'll need to use the `/#import structureName` command, followed by the `/#confirm` command (should you wish to cancel the import, you may "cancel" instead of confirm). Once you are done making your edits, repeat the process for exporting a structure, but use the structure's name during export: `/#export structureName`. This will overwrite the previous export.
+
+Note: The commands listed in this page are the most used commands of RC. Until you've memorized them, you can use tab completion on `/#` to bring up a list of RC commands.
   
