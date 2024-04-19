@@ -1,6 +1,6 @@
 # How To Use This Wiki
 
-This wiki is meant to be read in sequence, using the order of sections in the sidebar (ignore the pages tab, Github sorts that alphabetically). However, you can just skip to the section you need. Every page in the wiki has a header which lists pages with required knowledge to properly understand the page you're on. The exception being all pages under the "Getting Started" section, whose information is required to understand all pages in this wiki. 
+This wiki is meant to be read in sequence, using the order of sections in the sidebar (ignore the pages tab, Github sorts that alphabetically. You can use it to find sections within a page though). However, you can just skip to the section you need. Every page in the wiki has a header which lists pages with required knowledge to properly understand the page you're on. The exception being all pages under the "Getting Started" section, whose information is required to understand all pages in this wiki. 
 
 # Structure GUI
 
