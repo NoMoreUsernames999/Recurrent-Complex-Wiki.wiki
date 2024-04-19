@@ -51,7 +51,7 @@ The options in this window include:
 
 ## Biomes & Dimensions
 
-The biome and dimension windows are essentially identical. They are used to determine which biomes and dimensions the structure can spawn in.\ 
+The biome and dimension windows are essentially identical. They are used to determine which biomes and dimensions the structure can spawn in.\
 <img src="https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/blob/main/images/biome_window.png" alt="Biome window" width="640" height="360">\
 There are several presets which have default entries you can apply, or you can clear them and edit your own. The edit window has a single text box for expressions and a slider for weight, which determines the chance of the expression being evaluated vs any other expressions you have added. E.g this can be used to have two rules, one which allows the structure to spawn in plains biomes, and one that doesn't but with a weight of 0.5. This would allow the structure to generate in plains only 50% of the time.\
 For now, we'll use an example of a simple single entry matcher. `id=entry`, where "entry" is a biome or dimension ID, depending on which window you're in. E.g `id=forest` and `id=0` would allow the structure to only spawn in the forest biome, and only within the overworld dimension. You can also specify a namespace for the biome with `minecraft:forest` if another mod happens to add a biome with the same name.  
