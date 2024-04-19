@@ -14,6 +14,12 @@ A basic feature of all text boxes within the structure GUI. The circle to the ri
 * **Yellow:** Indicates a valid syntax but incorrect data, such as a non existent biome, dimension, or block ID used in the rule set.
 * **Red:** Indicates invalid syntax. You should refer to the expressions page in the wiki to reference valid rules. 
 
+# Editing Presets
+
+The Structure GUI has various default presets that it applies to certain options, which cannot be edited by the player until selecting the edit preset buttons, which either look like a blue 0 or a D.
+<img src="https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/blob/main/images/preset_edit.png" alt="indicator" width="900" height="200">\
+Any references to editing presets or changing options in preset windows involves toggling these options, which you will likely be doing for every structure you create.
+
 # Block Selector
 
 The Block Selector item is what's used for exporting structures. After a structure is built, you must select its bounds, which can be pictured as an imaginary box, with the Block Selector item. Exporting a structure is covered further in Building A Structure.  
