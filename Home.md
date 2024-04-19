@@ -51,6 +51,7 @@
 [Cave Floor Structure]()\
 [Cave Ceiling Structure]()\
 [Patterned Structures]()\
+[Surface Block Type Generation Restriction]()\
 [Spawn Structure]()\
 [Static Structure]()\
 [Structure Spawn Count Limit]()\
