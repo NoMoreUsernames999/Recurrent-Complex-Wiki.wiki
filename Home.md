@@ -40,6 +40,7 @@
 ## Examples
 
 [Basic Structure]()\
+[Custom Loot In Structures]()\
 [Trees]()\
 [Natural Terrain Features]()\
 [Floating Structure]()\
