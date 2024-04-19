@@ -43,7 +43,7 @@ Used to determine whether a structure or loot table will load, based on its depe
 * **strc:a** - Returns true if a structure with ID 'a' is currently loaded.
 * **reg:a.b** - Finds the registry with ID 'a', and evaluates the variable 'b' in it.
 
-[Examples]()
+[Examples](#dependency-examples)
 
 # Biome & Dimension Expressions
 
@@ -53,7 +53,7 @@ Used to evaluate biome checks.
 * **name=a** - Returns true if the biome has the name 'a'.\
 Note: The "type" expression, when used for dimensions, is supposed to call on a library which assigns type tags to dimensions. Currently though, no mods utilize this system so it is effectively useless in the dimensions tab outside of vanilla ones. 
 
-[Examples]()
+[Examples](#biome-examples)
 
 # Block Expressions
 
@@ -68,7 +68,7 @@ If the block is positioned, the following variables are also available:
 * **sustains.a** (Note the ".") - Returns true if the block sustains a given plant type. 'a' can be either of: trees, mushrooms, cacti.
 * **blocks:a** - Returns true if 'a' blocks the designated thing. Valid values for 'a' are: movement, light.
 
-[Examples]()
+[Examples](#block-examples)
 
 A command expression defines if a command is matched (e.g. should be executed).
 * **name=a** - Returns true if the executing player / block has the specified name.
