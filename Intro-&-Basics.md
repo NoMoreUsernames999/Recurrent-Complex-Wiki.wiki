@@ -18,6 +18,12 @@ A basic feature of all text boxes within the structure GUI. The circle to the ri
 
 The Block Selector item is what's used for exporting structures. After a structure is built, you must select its bounds, which can be pictured as an imaginary box, with the Block Selector item. Exporting a structure is covered further in Building A Structure.  
 
+# Weighted Chance
+
+(If familiar with weighted chance, you can skip this section)\
+Recurrent Complex uses "weight based chance" to determine the chance of one of its structures generating. This is based on the concept of having several objects in a pool and assigning each of them "weight values," which are measured against each other to determine the odds of being rolled.\
+Think of it like 3 marbles of different colour, red, blue, and green, being placed in a box with a mechanism to pick one of the marbles based on a number assigned to it (its "weight"). The weight of a marble is compared to all the other marbles when the mechanism is deciding which to choose. So if all the marbles have a weight of 1.0, then they all have an equal chance of being chosen. If the red marble has a weight of 2.0 while the others have a weight of 1.0, then the red marble has **twice** the chance of being chosen over the other marbles. If it were given a weight of 1.5, then it has 1.5x the chance of being chosen. If you raised the chance of the red marble to 4.0, but raised the other marbles to 2.0, then the red marble would still only have twice the chance of being chosen, because *relative to the other marbles*, its weight is only twice their value. This is essentially how weighted chances work. Keep this in mind, as doing something like doubling the weight of all structures won't increase their frequency, it will literally change nothing. How to adjust structure weight and frequency, will be covered in detail in the "advanced" section.   
+
 # Compatibility
 
 Recurrent Complex will not generate a structure where another already exists, but is only able to recognize the location of structures which are generated through the vanilla structure system or by Recurrent Complex itself. This means that it is **incompatible with** mods such as **Ancient Warfare 2** and **Lost Cities**. If used together, structures from RC and these mods will overwrite each other.
