@@ -1,0 +1,1 @@
+The commands listed in this page are the most used commands of RC. Until you've memorized them, you can use tab completion on `/#` to bring up a list of RC commands.
