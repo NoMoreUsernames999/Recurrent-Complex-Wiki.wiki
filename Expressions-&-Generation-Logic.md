@@ -47,11 +47,11 @@ Used to determine whether a structure or loot table will load, based on its depe
 
 # Biome & Dimension Expressions
 
-Used to evaluate biome checks.
+Used to evaluate biome checks. 
 * **id=a** - Returns true if the ID matches 'a'. Takes an alphabetical ID for biomes and numerical for dimensions. 
 * **type=a** - Returns true if the biome matches the biome dictionary type 'a'. You can find out biome types with /#biome.
 * **name=a** - Returns true if the biome has the name 'a'.\
-Note: The "type" expression, when used for dimensions, is supposed to call on a library which assigns type tags to dimensions. Currently though, no mods utilize this system so it is effectively useless in the dimensions tab outside of vanilla ones. 
+Note: The "type" expression, when used for dimensions, is supposed to call on a library which assigns type tags to dimensions. Currently though, no mods utilize this system so it is effectively useless in the dimensions tab outside of vanilla ones. Also, **RC can't generate structures in the End**, so -1 is an invalid value.
 
 [Examples](#biome-examples)
 
@@ -63,7 +63,7 @@ Used to evaluate block checks.
 * **property[a]=b** - Returns true if the block has the property with name a, and its value is b.
 * **id=a** - Returns true if the block has the specified ID.
 
-If the block is positioned, the following variables are also available:
+If the block is positioned (e.g using rays in the placer window), the following variables are also available:
 * **is:a** - Returns true if the block matches the criteria. Valid values for 'a' are: leaves, air, foliage, replaceable, liquid, water, lava.
 * **sustains.a** (Note the ".") - Returns true if the block sustains a given plant type. 'a' can be either of: trees, mushrooms, cacti.
 * **blocks:a** - Returns true if 'a' blocks the designated thing. Valid values for 'a' are: movement, light.
@@ -95,23 +95,47 @@ Examples can be found in [Transformers]().
 
 ### Dependency Examples
 
-WIP
+`mod:mekanism` - only load the structure of Mekanism is installed. 
+
+`mod:mekanism & mod:ebwizardry` - only load the structure of both Mekanism and Electroblob's Wizardry is installed, if the structure uses blocks from both.  
+
+`(mod:mekanism | mod:ic2) & !mod:ebwizardry` - Only load the structure if Mekanism or IC2 is installed, *and* Electroblob's Wizardry is **not** installed. Can be used for only enabling structures themed around these two tech mods, but not if that magic mod is installed. 
+
+`strc:LargeOak` - Only load the structure if another structure called LargeOak is also loaded. Can be used for things like dynamic structure pieces which depend on a parent structure being present. 
+
+`strc:DarkTower | mod:sakura | strc:LightTower` - Only load the structure if either the structures DarkTower or LightTower are loaded, or if the Sakura mod is installed. 
 
 ### Biome Examples
 
-WIP
+`id=plains` - Only allow the structure to generate in the plains biome. 
+
+`!id=plains | !id=forest`- Do not allow the structure to generate in the plains or forests biome. 
+
+`type=BEACH | id=minecraft:desert` - Only allow the structure to generate in beach type biomes, or *specifically* in Minecraft's desert biome. 
+
+`(type=OCEAN | type=BEACH) & !id=deep_ocean | name=lagoon` - Only allow the structure to generate in ocean or beach type biomes, **except** when that biome has the ID "deep_ocean" or the name "lagoon."
 
 ### Dimension Examples
 
-WIP
+`id=0` - Only allow the structure to generate in the Overworld. 
+
+`id=0 | id=-1` - Only allow the structure to generate in the Overworld and the Nether. 
+
+`!id=0 | id=5` - Allow the structure to generate in every dimension **except** the Overworld and dimension 5.
 
 ### Block Examples
 
-WIP
+`id=minecraft:stone` - Only allow the structure to generate if the blocks it generates on is Minecraft stone.
+
+'!(id=minecraft:wool & metadata=0)` - Only allow the structure to generate if the block it generates on is **not** white wool. 
+
+`id=minecraft:wool & metadata=1-15` - Only allow the structure to generate on wool blocks of any colour except white.  
 
 ### Positioned Block Examples
 
-WIP
+`!id=minecraft:leaves & is:foliage` - Only allow the structure to generate if the block is foliage, but only if it **isn't** Minecraft leaves. 
+
+`(!blocks:movement & !is:liquid) | id=minecraft:sand` - Used with something like a dynamic movement ray in the placer to look for the surface of the world when generating a structure. The ray will continue moving down as long as it **doesn't** encounter any solid or liquid blocks, **unless** that block is sand. Used for something like generating a structure on the surface unless it generates on sand/ in a desert, in which case it keeps tracing until it hits stone/ sandstone and generates it half buried.
 
 ### IF ELSE Statements
 
