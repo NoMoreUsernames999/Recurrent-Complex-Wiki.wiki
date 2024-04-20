@@ -117,7 +117,7 @@ Examples can be found in [Transformers]().
 
 `(type=OCEAN | type=BEACH) & !id=deep_ocean | name=lagoon` - Only allow the structure to generate in ocean or beach type biomes, **except** when that biome has the ID "deep_ocean" or the name "lagoon."
 
-[Back](#biome-&-dimension-expressions)
+[Back](#Biome-&-Dimension-Expressions)
 
 ### Dimension Examples
 
@@ -127,7 +127,7 @@ Examples can be found in [Transformers]().
 
 `!id=0 | id=5` - Allow the structure to generate in every dimension **except** the Overworld and dimension 5.
 
-[Back](#biome-&-dimension-expressions)
+[Back](#Biome-&-Dimension-Expressions)
 
 ### Block Examples
 
