@@ -45,7 +45,7 @@ Used to determine whether a structure or loot table will load, based on its depe
 
 [Examples](#dependency-examples)
 
-# Biome & Dimension Expressions
+# Biome And Dimension Expressions
 
 Used to evaluate biome checks. 
 * **id=a** - Returns true if the ID matches 'a'. Takes an alphabetical ID for biomes and numerical for dimensions. 
@@ -117,7 +117,7 @@ Examples can be found in [Transformers]().
 
 `(type=OCEAN | type=BEACH) & !id=deep_ocean | name=lagoon` - Only allow the structure to generate in ocean or beach type biomes, **except** when that biome has the ID "deep_ocean" or the name "lagoon."
 
-[Back](#Biome-&-Dimension-Expressions)
+[Back](#Biome-And-Dimension-Expressions)
 
 ### Dimension Examples
 
@@ -127,7 +127,7 @@ Examples can be found in [Transformers]().
 
 `!id=0 | id=5` - Allow the structure to generate in every dimension **except** the Overworld and dimension 5.
 
-[Back](#Biome-&-Dimension-Expressions)
+[Back](#Biome-And-Dimension-Expressions)
 
 ### Block Examples
 
