@@ -18,8 +18,8 @@
 [Managing Structure Files](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Managing-Structure-Files)\
 [Chests & Loot Generation](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Chests-&-Loot-Generation)\
 [Expressions & Generation Logic](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Expressions-&-Generation-Logic)\
-[Structure Types](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Structure-Types)\
 [Building A Structure In Depth](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Building-A-Structure-In-Depth)\
+[Structure Types](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Structure-Types)\
 [Commands](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Commands)
 
 ## Advanced
