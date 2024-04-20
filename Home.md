@@ -41,10 +41,11 @@
 
 [Basic Structure]()\
 [Custom Loot In Structures]()\
-[Trees]()\
+[Custom Trees]()\
 [Natural Terrain Features]()\
 [Floating Structure]()\
 [Underground Structure]()\
+[Structure Mob Management]()\
 [Underwater Floating Structure]()\
 [Ocean Floor Structure]()\
 [Under Ocean Floor Structure]()\
@@ -52,6 +53,8 @@
 [Cave Ceiling Structure]()\
 [Patterned Structures]()\
 [Surface Block Type Generation Restriction]()\
+[Replacing Vanilla Structures]()\
+[Replacing Village Houses]()\
 [Spawn Structure]()\
 [Static Structure]()\
 [Structure Spawn Count Limit]()\
