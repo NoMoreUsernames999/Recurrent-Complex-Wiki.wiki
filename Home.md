@@ -56,7 +56,6 @@
 [Replacing Vanilla Structures]()\
 [Replacing Village Houses]()\
 [Spawn Structure]()\
-[Static Structure]()\
 [Structure Spawn Count Limit]()\
 [Mazes]()\
 [Towns]()\
