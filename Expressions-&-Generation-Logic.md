@@ -105,6 +105,8 @@ Examples can be found in [Transformers]().
 
 `strc:DarkTower | mod:sakura | strc:LightTower` - Only load the structure if either the structures DarkTower or LightTower are loaded, or if the Sakura mod is installed. 
 
+[Back](#dependency-expressions)
+
 ### Biome Examples
 
 `id=plains` - Only allow the structure to generate in the plains biome. 
@@ -115,6 +117,8 @@ Examples can be found in [Transformers]().
 
 `(type=OCEAN | type=BEACH) & !id=deep_ocean | name=lagoon` - Only allow the structure to generate in ocean or beach type biomes, **except** when that biome has the ID "deep_ocean" or the name "lagoon."
 
+[Back](#biome-&-dimension-expressions)
+
 ### Dimension Examples
 
 `id=0` - Only allow the structure to generate in the Overworld. 
@@ -123,13 +127,17 @@ Examples can be found in [Transformers]().
 
 `!id=0 | id=5` - Allow the structure to generate in every dimension **except** the Overworld and dimension 5.
 
+[Back](#biome-&-dimension-expressions)
+
 ### Block Examples
 
 `id=minecraft:stone` - Only allow the structure to generate if the blocks it generates on is Minecraft stone.
 
 '!(id=minecraft:wool & metadata=0)` - Only allow the structure to generate if the block it generates on is **not** white wool. 
 
-`id=minecraft:wool & metadata=1-15` - Only allow the structure to generate on wool blocks of any colour except white.  
+`id=minecraft:wool & metadata=1-15` - Only allow the structure to generate on wool blocks of any colour except white.
+
+[Back](#block-expressions)
 
 ### Positioned Block Examples
 
@@ -137,8 +145,12 @@ Examples can be found in [Transformers]().
 
 `(!blocks:movement & !is:liquid) | id=minecraft:sand` - Used with something like a dynamic movement ray in the placer to look for the surface of the world when generating a structure. The ray will continue moving down as long as it **doesn't** encounter any solid or liquid blocks, **unless** that block is sand. Used for something like generating a structure on the surface unless it generates on sand/ in a desert, in which case it keeps tracing until it hits stone/ sandstone and generates it half buried.
 
+[Back](#block-expressions)
+
 ### IF ELSE Statements
 
 `global:decayTreeLeaves ?? true :: false` - If the config option decayTreeLeaves is set to true, then allow the structure to generate, otherwise return false and block this structure from generating. 
+
+[Back](#logoc-operators)
 
 WIP 
