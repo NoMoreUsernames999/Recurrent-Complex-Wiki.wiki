@@ -133,9 +133,11 @@ Examples can be found in [Transformers]().
 
 `id=minecraft:stone` - Only allow the structure to generate if the blocks it generates on is Minecraft stone.
 
-'!(id=minecraft:wool & metadata=0)` - Only allow the structure to generate if the block it generates on is **not** white wool. 
+`!(id=minecraft:wool & metadata=0)` - Only allow the structure to generate if the block it generates on is **not** white wool. 
 
 `id=minecraft:wool & metadata=1-15` - Only allow the structure to generate on wool blocks of any colour except white.
+
+`sustains.trees & !bop:loamy_dirt` - Only allow the structure to generate on grass blocks that trees can grow on as long as it **isn't** Biomes O Plenty loamy dirt.
 
 [Back](#block-expressions)
 
