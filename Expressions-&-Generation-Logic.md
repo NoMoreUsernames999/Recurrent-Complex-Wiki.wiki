@@ -139,4 +139,6 @@ Examples can be found in [Transformers]().
 
 ### IF ELSE Statements
 
+`global:decayTreeLeaves ?? true :: false` - If the config option decayTreeLeaves is set to true, then allow the structure to generate, otherwise return false and block this structure from generating. 
+
 WIP 
