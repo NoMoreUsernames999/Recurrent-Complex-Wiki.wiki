@@ -153,6 +153,6 @@ Examples can be found in [Transformers]().
 
 `global:decayTreeLeaves ?? true :: false` - If the config option decayTreeLeaves is set to true, then allow the structure to generate, otherwise return false and block this structure from generating. 
 
-[Back](#logoc-operators)
+[Back](#logic-operators)
 
 WIP 
