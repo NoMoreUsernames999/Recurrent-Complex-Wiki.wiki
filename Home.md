@@ -29,7 +29,7 @@
 [Making A Town](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Making-A-Town)\
 [Dynamic Structures](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Dynamic-Structures)\
 [Advanced Maze Rules](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Advanced-Maze-Rules)\
-[Custom Generation Categories](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Custom-Generation-Categories)\
+[Custom Frequency Categories](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Custom-Frequency-Categories)\
 [Terrain Blending](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Terrain-Blending)\
 [Spawn Structures](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Spawn-Structures)\
 [Transformers](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Transformers)\
