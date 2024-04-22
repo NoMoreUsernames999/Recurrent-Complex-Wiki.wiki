@@ -48,7 +48,7 @@ You can use the `/#write natural_generation_category <type>` command to print a 
 
 The placer is used to determine how exactly your structure generates. For structures using fancier foundations, using the baseline is a must. You'll want to make this value equal to the number of blocks underneath the building/ that are meant to be buried upon generation. You can use the expression box below it to determine which blocks the baseline is evaluated on, e.g for structures that have irregular bottoms.   
 
-When it comes to determining your placer rules, there are several presets you can base off of for common generation types to save time. Should you wish to make your own, set your preset to "clear" and then start adding your own rules. There are two rule categories, "limit" and "match." 
+When it comes to determining your placer rules, there are several presets you can base off of for common generation types to save time. Should you wish to make your own, set your preset to "clear" and then start adding your own rules. There are two rule categories, "limit" and "match."\
 <img src="https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/blob/main/images/placer_window.png" alt="Placer window" width="630" height="360">\
 Limit is essentially how your structure is placed, and Match is the restrictions for placing it. If the Match rules aren't matched, then the structure is prevented from generating. 
 
@@ -58,8 +58,11 @@ You can also have multiple Matchers for the same structure, which is where the P
 
 Limit decides how the structure is positioned in the world. A sort of "commands" is used in Limit, and are evaluated top to bottom, so the order does matter.\
 <img src="https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/blob/main/images/placer_window_r.png" alt="Placer window" width="630" height="360">\
-Each command is essentially a calculation that moves a number of blocks, and can have an "acceptance rate." This determines if the distance moved is a valid generation point or not. Values over 1.0 are considered valid, and values of 0.0 are used when positioning the placer. The different command types are:
-* **Dynamic Move:**
-* **Dynamic Position:**
-* **Finder:** **Surface Finder** prefills the necessary expressions.
-* **Move:**
+Each command is essentially a calculation that moves a number of blocks, and can have an "acceptance rate." This determines if the distance moved is a valid generation point or not. Values over 1.0 are considered valid, and values of 0.0 are used when positioning the placer. For example, using a move command with an acceptance of 1.0 would designate that Y range as valid generation points (higher values would give priorities to a given range if using multiple acceptable ranges). The different command types are:
+* **Dynamic Move:** Used to move up or down an amount based on the structure's height. Used for fine tuning, e.g ensuring a structure doesn't generate too close to the world height limit (moving the placer to world height, then dynamic move down), or generates just below the surface (surface finder, and then dynamic move down). 
+* **Dynamic Position:** Used to find world positions such as world height or bedrock. These are always used at the beginning of a Limit sequence to set an initial position to move from. 
+* **Finder:** This moves the placer based on an expression set. E.g after moving to world height you could move downwards until you find a solid block that isn't sand, allowing you to place your structure on the surface in normal biomes or half buried in desert biomes. You could also use it to place structures on cave surfaces by dynamic positioning at bedrock and moving up until it detects air, and then another rule to move up until it detects stone. There is also a **Surface Finder** command that is a Finder which prefills the necessary expressions for a generic surface finder, due to frequency of use.
+* **Move:** Moves the placer a set number of blocks (use negative numbers to move down). Used in conjunction with positional commands to, for example, generate floating structures. 
+
+### Examples:
+
