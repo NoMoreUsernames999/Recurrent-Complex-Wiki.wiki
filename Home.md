@@ -59,7 +59,7 @@
 [Structure Spawn Count Limit]()\
 [Mazes]()\
 [Towns]()\
-[Dynamic structures: Castle, Space Station, Floating Islands]()\
+[Dynamic Structures: Castle, Space Station, Floating Islands](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Dynamic-Structures:-Castle,-Space-Station,-Floating-Islands)\
 [NPC In Structures]()
 
 
