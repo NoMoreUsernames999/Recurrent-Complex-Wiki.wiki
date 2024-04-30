@@ -1,8 +1,8 @@
 ### Page Index
 
-[Root Window](#root-window)
-[Generation Basics](#generation-basics)
-[Placer](#placer)
+[Root Window](#root-window)\
+[Generation Basics](#generation-basics)\
+[Placer](#placer)\
 [Biomes & Dimensions](#biomes-and-dimensions)
 
 # Root Window
