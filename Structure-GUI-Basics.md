@@ -1,10 +1,3 @@
-### Page Index
-
-[Root Window](#root-window)\
-[Generation Basics](#generation-basics)\
-[Placer](#placer)\
-[Biomes & Dimensions](#biomes-and-dimensions)
-
 # Root Window
 
 The structure GUI is where you will be doing all of your rules editing, and can be brought up during structure export or at any time with the structure edit command.\
