@@ -8,7 +8,7 @@
 [Environment Expressions](#environment-expressions)\
 **Examples**\
 [Dependency Examples](#dependency-exmaples)\
-[Biome Examples](#Biome Examples)\
+[Biome Examples](#Biome-Examples)\
 [Dimension Examples](#Dimension-Examples)\
 [Block Examples](#Block-Examples)\
 [Positioned Block Examples](#Positioned-Block-Examples)\
