@@ -1,3 +1,10 @@
+### Page Index
+
+[Root Window](#root-window)
+[Generation Basics](#generation-basics)
+[Placer](#placer)
+[Biomes & Dimensions](#biomes-and-dimensions)
+
 # Root Window
 
 The structure GUI is where you will be doing all of your rules editing, and can be brought up during structure export or at any time with the structure edit command.\
@@ -50,7 +57,7 @@ The options in this window include:
 * **Sources:** An [expression](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Expressions-&-Generation-Logic) which determines which blocks the baseline will evaluate from. The default causes the baseline checker to ignore air and RC "generic space" blocks, meaning it will look for solid ground to measure baseline from).
 * **Presets:** Placer presets which can be used to determine generic rules. To edit a rule set, select the blue "0" to the right. To setup your own, simply remove the existing ones and use "+" to add your own.
 
-## Biomes & Dimensions
+## Biomes And Dimensions
 
 The biome and dimension windows are essentially identical. They are used to determine which biomes and dimensions the structure can spawn in.\
 <img src="https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/blob/main/images/biome_window.png" alt="Biome window" width="640" height="360">\
