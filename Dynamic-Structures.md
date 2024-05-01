@@ -22,7 +22,7 @@ The easiest way to make sure you segments line up is by using segment slices to 
 Here you can see that the portion of the structure which connects to the next one has been sliced out in a 1 block width (this can be done vertically or horizontally). Any contact between the two sections that isn't against two walls should build off of these slices. This ensures that both sections have this slice and line up perfectly when generated. You might also find it easier to build your structure in its entirety and then use world edit to cut out the portions you plan on making dynamic. Make sure you're still building with sectioning in mind. Keeping parts of your build adjacent to the edge of a section simpler in design will help with matching up the sections. In this example I've made a castle that I then cut out portions of and then made slices to base further variants on:\
 <img src="" alt="Castle example" width="640" height="360">\
 <img src="" alt="Cut out example" width="640" height="360">\
-<img src="" alt="Castle segment example" width="640" height="360">\
+<img src="" alt="Castle segment example" width="640" height="360">
 
 Having a mod which allows measuring block distances (e.g bibliocraft's tape measure) can help in designing your segments.\
 So far the examples shown have used a fixed layout, where the locations of segments are constant. These are best used for compact builds where you're sectioning off portions of a single building or structure where the location of segments can't change, such as the castle. The second type of dynamic structure is one where the structure branches out more and can have a varying layout. One example of this is a space station:\
@@ -39,3 +39,9 @@ Then within each of these Command windows, add a vanilla command entry to execut
 The actual structures that you're pointing to with these are exported as regular structures that generate using the natural generation type, which allows them to use the Placer, and have `false` in the world expression box:\
 <img src="" alt="False example" width="640" height="360">\
 This prevents the structure from generating naturally, so it only appears in this dynamic structure cluster (gen command forces generation and ignores these checks). Your parent will now generate and trigger each Command script listed in the Multiple script, and which command is chosen for each entry will be randomized from the list of vanilla commands based on their weights.
+
+This method could even be combined with one of the above ones to make each segment generate its own child structures, making each piece dynamic too. And of course, since none of these sections are connected to each other, you can enable them to be rotatable. 
+
+# Examples 
+
+For examples of creating some of the dynamic structures listed in this page, go [here (fill in link)]().
