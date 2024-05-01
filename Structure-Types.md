@@ -41,7 +41,7 @@ The ingredients window is used to determine the block id of the sapling from whi
 The static generation type is used to create static structures, such as spawn structures. "Static" in this context means "constant/ unchanging." This allows you to set a fixed coordinate point at which your structure will generate across all worlds.\
 <img src="https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/blob/main/images/static_window.png" alt="In sapling window" width="640" height="360">\
 * **From Spawn:** Sets whether the coordinate is evaluated as a relative distance from the randomized world spawn coordinate, or an absolute value. E.g the world spawn has a randomization of several hundred blocks, so if you wanted a structure to always be directly 500 blocks north of spawn, you'd use "relative" with your coordinate set. Setting it to false would make the structure generate at a fixed coordinate in world.
-* **Coordinate:** Relative or absolute position.
+* **Position:** Relative or absolute coordinate position.
 * **Placer:** Regular placer expression window.
 * **Dimensions:** Expressions for the dimensions to which the structure applies to. Can be used to have a structure spawn at a coordinate across several dimensions, or do things like giving every dimension the same spawn structure.
 * **Pattern:** Used for repeating intervals of static generation. I'm not entirely sure how the offset factor works, but it may be based on the spread designated in the spacing boxes.
