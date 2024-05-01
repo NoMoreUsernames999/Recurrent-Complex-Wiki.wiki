@@ -31,4 +31,4 @@ Each box here represents an individual structure, with L1 marking the parent. Th
 
 # Terrain Conforming Dynamic Structures
 
-The third type of dynamic structure are those that conform to the terrain. Because structure blocks strictly determine the Y level of the structure they're generating, they are unable to use Placers. In extremely   
+The third type of dynamic structure are those that conform to the terrain. Because structure blocks strictly determine the Y level of the structure they're generating, they are unable to use Placers. In uneven terrain, such as the side of hills, this will result in floating structures if dynamic structures are allowed to generate there. You can, however, cause your dynamic structure to 
