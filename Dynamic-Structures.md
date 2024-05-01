@@ -9,8 +9,26 @@
 
 # Dynamic Structure Basics
 
-Generating a single structure through a script block was covered in the Structure Script Block page. Dynamic structures takes this a step further by using structure lists instead of a single structure in simple mode. The idea is to take a structure and segment it, with each section given its own structure pool. You can either do this in a fixed shape, such as a castle having different interiors; Or a dynamic shape, such as a space station having different layouts (sort of like the random layouts of mazes, but on a simpler and smaller scale).
+Generating a single structure through a script block was covered in the Structure Script Block page. Dynamic structures takes this a step further by using structure lists instead of a single structure in simple mode. The idea is to take a structure and segment it, with each section given its own structure pool. You can either do this in a fixed shape, such as a castle having different interiors; Or a dynamic shape, such as a space station having different layouts (sort of like the random layouts of mazes, but on a simpler and smaller scale). Note that with dynamic structures, you'll rarely ever want the structure blocks set to random facing so that things line up properly. 
 
 # Planning A Dynamic Structure
 
- 
+Since everything has to line up perfectly, you'll need to plan out the design, layout, and shape of your structure and its sections before you start building. You'll need to build your segments in a way that the different variants all line up properly with the sections they're connecting to, and you'll need to remember to make sure you segments don't exceed their bounds and carve into nearby portions. This also means checking to see all your sections fit when generated and you're not accidentally chaining segments that loop around and carve into your structure. Take lots of measurements and do a lot of testing.  
+
+# Building Your Structure
+
+The easiest way to make sure you segments line up is by using segment slices to build off of:\
+<img src="" alt="Segment example" width="640" height="360">\
+Here you can see that the portion of the structure which connects to the next one has been sliced out in a 1 block width (this can be done vertically or horizontally). Any contact between the two sections that isn't against two walls should build off of these slices. This ensures that both sections have this slice and line up perfectly when generated. You might also find it easier to build your structure in its entirety and then use world edit to cut out the portions you plan on making dynamic. Make sure you're still building with sectioning in mind. Keeping parts of your build adjacent to the edge of a section simpler in design will help with matching up the sections. In this example I've made a castle that I then cut out portions of and then made slices to base further variants on:\
+<img src="" alt="Castle example" width="640" height="360">\
+<img src="" alt="Cut out example" width="640" height="360">\
+<img src="" alt="Castle segment example" width="640" height="360">\
+
+Having a mod which allows measuring block distances (e.g bibliocraft's tape measure) can help in designing your segments.\
+So far the examples shown have used a fixed layout, where the locations of segments are constant. These are best used for compact builds where you're sectioning off portions of a single building or structure where the location of segments can't change, such as the castle. The second type of dynamic structure is one where the structure branches out more and can have a varying layout. One example of this is a space station:\
+<img src="" alt="Station example" width="640" height="360">\
+Each box here represents an individual structure, with L1 marking the parent. They are colour coded to show which ones belong to the same structure pool. Each blue dot represents a structure block. Unlike with the previous example where each section needs its own pool, here you can have them in multiple locations because there is far more open space, and the segments where the "station modules" would connect can be made into vary simple corridors that match across all the structures. This allows for adding things like bends or junctions that can dynamically change the orientation of further sections. Each section can have their own structure blocks that will immediately trigger the generation of the next section, and the direction this happens in is randomized based on the structures available in the pool. In this blueprint we have an example segment off to the side that if substituted would generate the left end bit of the station outwards in a T. Since we don't want the generation to go on forever, sections immediately adjacent to where we'd want the structure to stop generating should have pools that generate "end" segments, which would be structures without a structure block inside them. Here, red marks structures with structure blocks that pull from generation pools of segments that also have structure blocks within them, triggering further generation. Green marks structures with structure blocks that only pull from pools that generate end segments. And blue are end segments without structure blocks inside them. 
+
+# Terrain Conforming Dynamic Structures
+
+The third type of dynamic structure are those that conform to the terrain. Because structure blocks strictly determine the Y level of the structure they're generating, they are unable to use Placers. In extremely   
