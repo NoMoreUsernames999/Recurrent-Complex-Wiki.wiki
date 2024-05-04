@@ -29,7 +29,7 @@ The above file is the "Adventure" category. The following is a breakdown of all 
 - **dimensionMatcher:** List of dimensions to which this spawn chance modifier applies. Defaults to "all" if unspecified.
 - **defaultSpawnChance:** This parameter is the default chance to spawn per chunk, and is required. Takes a decimal percentage. You can also instead provide it as a `defaultSpawnChances` array (e.g. "defaultSpawnChances": [0.1, 0.2]). 
 - **spawnDistanceMultiplier:** This is used to make structures in this category spawn more/ less often when further away from spawn. Evaluated as a **multiplier** percentage. E,g -0.5 means 50% chance less per chunk than the previous, or 0.01 means 1% chance more per chunk.
-- **spawnDistanceMultiplierCap:** The cap for how much the spawn chance can be incremented to. Defaults to 1.0.
+- **spawnDistanceMultiplierCap:** The cap for how much the spawn chance modifier can be incremented to. Defaults to 1.0.
 - **selectableInGUI:** Toggles whether users can select this generation category in the in game GUI.
 - **title:** The name of this generation category that appears in the in game GUI.
 - **tooltip:** The tooltip text for this entry that appears in the in game GUI. Takes a comma separated array of strings. I recommend filling this out even if only for personal use. You'd be surprised how often you forget the reason for changes you've made. 
