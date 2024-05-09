@@ -118,7 +118,7 @@ Cancels a promoted action.
 
 ### Command:preview
 
-Switches the current selection mode. Setting the mode to 'none' will change all operations to perform instantly instead of promoting confirmation. Setting the mode to 'shape' will change it to preview again. 
+Switches the current selection mode. Setting the mode to 'none' will change all operations to perform instantly instead of prompting confirmation. Setting the mode to 'shape' will change it to preview again. 
 
 ### Command:files
 
