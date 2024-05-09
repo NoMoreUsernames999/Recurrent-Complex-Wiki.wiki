@@ -37,7 +37,7 @@
 [Performance Through Dynamic Structures](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Performance-Through-Dynamic-Structures)\
 [Custom NPC Through RC](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Custom-NPC-Through-RC)
 
-## Examples
+## Examples (WIP)
 
 [Basic Structure]()\
 [Custom Loot In Structures]()\
