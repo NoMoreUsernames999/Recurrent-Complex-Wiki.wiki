@@ -51,4 +51,4 @@ In RC, this may refer to a dynamic structure such as mazes, where the entrance t
 
 Recurrent Complex will not generate a structure where another already exists, but is only able to recognize the location of structures which are generated through the vanilla structure system or by Recurrent Complex itself. This means that it is **incompatible with** mods such as **Ancient Warfare 2** and **Lost Cities**. If used together, structures from RC and these mods will overwrite each other.
 
-Recurrent Complex will also not generate in biomes or dimensions which are not coded properly. Currently the known list includes the vanilla End and the Beneath dimension (the latter partially works). 
+Recurrent Complex will also not generate in biomes or dimensions which are not coded properly. Currently the known list includes the vanilla End and the Beneath dimension (the latter partially works, and the former has a workaround shown [here](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/End-Compatibility)). 
