@@ -39,6 +39,7 @@
 
 ## Examples
 
+[End Dimension Compatibility](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/End-Compatibility)\
 [Basic Structure]()\
 [Trees]()\
 [Natural Terrain Features]()\
