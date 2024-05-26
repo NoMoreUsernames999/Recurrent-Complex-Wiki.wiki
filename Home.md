@@ -39,6 +39,7 @@
 
 ## Examples (WIP)
 
+[End Dimension Compatibility](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/End-Compatibility)\
 [Basic Structure]()\
 [Custom Loot In Structures]()\
 [Custom Trees]()\
