@@ -65,7 +65,7 @@ Used to evaluate block checks.
 
 If the block is positioned (e.g using rays in the placer window), the following variables are also available:
 * **is:a** - Returns true if the block matches the criteria. Valid values for 'a' are: leaves, air, foliage, replaceable, liquid, water, lava.
-* **sustains.a** (Note the ".") - Returns true if the block sustains a given plant type. 'a' can be either of: trees, mushrooms, cacti (**Attention:** "Sustains" checks are currently broken when used in a transformer in the Transformers tab. If you want to do a sustains check, put it in the Match window of the Placer).
+* **sustains.a** (Note the ".") - Returns true if the block sustains a given plant type. 'a' can be either of: trees, mushrooms, cacti (**Attention:** "Sustains" checks are currently broken when used in a transformer in the Transformers tab. **This prevents the structure from spawning.** If you want to do a sustains check, put it in the Match window of the Placer).
 * **blocks:a** - Returns true if 'a' blocks the designated thing. Valid values for 'a' are: movement, light.
 
 [Examples](#block-examples)
