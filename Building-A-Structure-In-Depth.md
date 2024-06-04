@@ -29,7 +29,7 @@ Filling a selected structure space with negative space automatically can be done
 On smaller structures, a simpler foundation of natural ground blocks also works.\
 <img src="https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/blob/main/images/house_floor_example.png" alt="Ground foundation" width="630" height="360">\
 <img src="https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/blob/main/images/house_floor_gen.png" alt="Ground foundation" width="630" height="360">\
-This can be automated with the `/#natural floor` command, which will place natural ground on the underside of your structure. `/#natural smart` is also an alternative for both situations, as it will intelligently attempt to fill both negative space and natural ground (it usually succeeds).  
+This can be automated with the `/#natural floor` command, which will place natural ground on the underside of your structure. `/#natural smart` is also an alternative for both situations, as it will intelligently attempt to fill both negative space and natural ground (it usually succeeds, **but be warned that sometimes it incorrectly places the natural ground.** I personally prefer to manually fill in natural ground and then use the space fill command instead, or the floor and space commands separately).  
 
 Once all the blocks are set up, you can export the structure and configure your generation settings. To save time, it's beneficial to create dummy structures that you save to the "inactive" folder to create generation rule templates. By setting up rules you often use ahead of time, you can export using your dummy structure's name (e.g `/#export commonSurfaceTemplate`), and then save it under a different name to create a new structure file. Your "template" will remain untouched.
 
@@ -45,11 +45,11 @@ You can use the `/#write natural_generation_category <type>` command to print a 
 
 # Placer In Depth
 
-The placer is used to determine how exactly your structure generates. For structures using fancier foundations, using the baseline is a must. You'll want to make this value equal to the number of blocks underneath the building/ that are meant to be buried upon generation (such as terrain or basements, or structures that should always generate half buried). You can use the expression box below "Baseline" to determine which blocks the baseline is evaluated on, e.g for structures that have irregular bottoms.   
+The placer is used to determine how exactly your structure generates. For structures using fancier foundations, using the baseline is a must. You'll want to make this value equal to the number of blocks underneath the building/ that are meant to be buried upon generation (such as terrain or basements, or structures that should always generate half buried. Remember that positive values bury the structure and negative values raise it). You can use the expression box below "Baseline" to determine which blocks the baseline is evaluated on. By default it ignores air/ empty space.   
 
 When it comes to determining your placer rules, there are several presets you can base off of for common generation types to save time. Should you wish to make your own, set your preset to "clear" and then start adding your own rules. There are two rule categories, "Limit" and "Match."\
 <img src="https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/blob/main/images/placer_window.png" alt="Placer window" width="630" height="360">\
-Limit is essentially how your structure is placed, and Match is the restrictions for placing it. If the Match rules aren't matched, then the structure is prevented from generating. 
+Limit is essentially how your structure is placed, and Match is the restrictions for placing it. If the Match rules aren't matched, then the structure is prevented from generating. If you tend to use a custom set of rules often, you can also save it afterwards by selecting the "+" button that takes the place of the blue "O" you use to edit the placer. 
 
 The Matcher takes a positioned block expression (Ensure) and a block expression (Sources). E.g the default surface placer preset's Ensure of `!is:liquid` and Sources of `!air` will prevent the structure from generating on water or floating in the air.\
 <img src="https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/blob/main/images/placer_window_b.png" alt="Placer window" width="630" height="360">\
