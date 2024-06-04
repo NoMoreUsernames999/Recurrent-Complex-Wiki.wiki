@@ -42,9 +42,9 @@
 [End Dimension Compatibility](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/End-Compatibility)\
 [Basic Structure](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Basic-Structure-Example)\
 [Custom Loot In Structures WIP]()\
-[Custom Trees WIP]()\
-[Natural Terrain Features WIP]()\
-[Floating Structure WIP]()\
+[Custom Trees TWIP](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Custom-Trees-Example)\
+[Natural Terrain Features TWIP](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Natural-Terrain-Features-Example)\
+[Floating Structure TWIP](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Floating-Structure-Example)\
 [Underground Structure WIP]()\
 [Structure Mob Management WIP]()\
 [Underwater Floating Structure WIP]()\
