@@ -40,27 +40,27 @@
 ## Examples (WIP)
 
 [End Dimension Compatibility](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/End-Compatibility)\
-[Basic Structure]()\
-[Custom Loot In Structures]()\
-[Custom Trees]()\
-[Natural Terrain Features]()\
-[Floating Structure]()\
-[Underground Structure]()\
-[Structure Mob Management]()\
-[Underwater Floating Structure]()\
-[Ocean Floor Structure]()\
-[Under Ocean Floor Structure]()\
-[Cave Floor Structure]()\
-[Cave Ceiling Structure]()\
-[Patterned Structures]()\
-[Surface Block Type Generation Restriction]()\
-[Replacing Vanilla Structures]()\
-[Replacing Village Houses]()\
-[Spawn Structure]()\
-[Structure Spawn Count Limit]()\
-[Mazes]()\
-[Towns]()\
-[Dynamic Structures: Castle, Space Station, Floating Islands](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Dynamic-Structures:-Castle,-Space-Station,-Floating-Islands)\
-[NPC In Structures]()
+[Basic Structure](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Basic-Structure-Example)\
+[Custom Loot In Structures WIP]()\
+[Custom Trees WIP]()\
+[Natural Terrain Features WIP]()\
+[Floating Structure WIP]()\
+[Underground Structure WIP]()\
+[Structure Mob Management WIP]()\
+[Underwater Floating Structure WIP]()\
+[Ocean Floor Structure WIP]()\
+[Under Ocean Floor Structure WIP]()\
+[Cave Floor Structure WIP]()\
+[Cave Ceiling Structure WIP]()\
+[Patterned Structures WIP]()\
+[Surface Block Type Generation Restriction WIP]()\
+[Replacing Vanilla Structures WIP]()\
+[Replacing Village Houses WIP]()\
+[Spawn Structure WIP]()\
+[Structure Spawn Count Limit WIP]()\
+[Mazes WIP]()\
+[Towns WIP]()\
+[Dynamic Structures: Castle, Space Station, Floating Islands WIP](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Dynamic-Structures:-Castle,-Space-Station,-Floating-Islands)\
+[NPC In Structures WIP]()
 
 
