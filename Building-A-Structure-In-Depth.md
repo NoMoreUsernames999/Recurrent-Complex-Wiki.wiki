@@ -79,7 +79,8 @@ Set the placer rules to:
 - Dynamic position: Top.
 - Dynamic move: Down.
 - Mark: -100.\
-Evaluates as "move to world height, move down as much as the structure is tall (prevents generating too close to height limit), and mark every block for 100 blocks as a valid generation point.
+Evaluates as "move to world height, move down as much as the structure is tall (prevents generating too close to height limit), and mark every block for 100 blocks as a valid generation point.\
+(To actually get a floating structure to generate, additional setup is required in changing the Matcher to look for air instead of excluding it. See here for an [example](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Floating-Structure-Example)). 
 
 #### Surface placer for mountain tops and valleys only, with bias towards valleys.
 
