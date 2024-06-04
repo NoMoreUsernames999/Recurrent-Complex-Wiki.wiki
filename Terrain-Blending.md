@@ -14,7 +14,7 @@ As you can see, without blending, structures look pretty ugly. One basic method 
 
 Below is a visualization of the concept. A blob of terrain below the structure that is partially buried when it generates acts as the ground part of the blending, and a bowl shape of air centered on your structure that carves out a filling of negative space blocks acts as the above ground portion of the blending. In the diagram on the left of the image, you see an example of how this cuts into nearby terrain in a gradual slope, making it look more natural:\
 <img src="https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/blob/main/images/example_blend_bowl.png" alt="House example" width="640" height="360">\
-The different methods of terrain blending are explained in depth below. For a detailed step by step guide, see this [example (WIP link)](). 
+The different methods of terrain blending are explained in depth below. For a detailed step by step guide, see this [example](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Basic-Structure-Example/_edit). 
 
 # Terrain Blending
 
