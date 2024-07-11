@@ -45,7 +45,7 @@ And an example of why you don't want to use it on very hilly terrain:\
 
 The second method is the pillar method, which creates a tall pillar underneath your structure instead of a blob. It's best used for structures that generate in very hilly terrain, and is generally better suited for smaller structures (you don't really want very large structures generating in hilly terrain anyway). 
 
-To properly create a pillar, you'll want to set your brush source to sand, and then create a tower of spheres that gets slightly wider as it goes down. The reason for using sand is that it falls, creating a proper sharp gradient. You may also use the blending brush to smooth it out a little. Finally, use WorldEdit to replace the sand with stone, and then mix some natural ground blocks into the top and flatten it out a little. The end product should look something like this:\
+To properly create a pillar, you'll want to set your brush source to sand, and then create a tower of cylinders that gets slightly wider as it goes down. The reason for using sand is that it falls, creating a proper sharp gradient. You may also use the blending brush to smooth it out a little. Finally, use WorldEdit to replace the sand with stone, and then mix some natural ground blocks into the top and flatten it out a little. The end product should look something like this:\
 <img src="https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/blob/main/images/blending_pillar_example.png" alt="House example" width="640" height="360">\
 And here are a couple examples of it in action:\
 <img src="https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/blob/main/images/blending_pillar_generated.png" alt="House example" width="640" height="360">\
