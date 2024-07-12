@@ -60,7 +60,7 @@
 [Structure Spawn Count Limit WIP]()\
 [Mazes WIP]()\
 [Towns WIP]()\
-[Dynamic Structures: Castle, Space Station, Floating Islands TWIP](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Dynamic-Structures:-Castle,-Space-Station,-Crashed-Ship)\
+[Dynamic Structures: Castle, Space Station, Crashed Ship TWIP](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Dynamic-Structures:-Castle,-Space-Station,-Crashed-Ship)\
 [NPC In Structures WIP]()
 
 
