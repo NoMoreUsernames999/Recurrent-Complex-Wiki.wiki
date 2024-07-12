@@ -24,14 +24,14 @@
 
 ## Advanced
 
+[Terrain Blending](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Terrain-Blending)\
+[Spawn Structures](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Spawn-Structures)\
 [Structure Script Block](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Structure-Script-Block)\
 [Making A Maze](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Making-A-Maze)\
 [Making A Town](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Making-A-Town)\
 [Dynamic Structures](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Dynamic-Structures)\
 [Advanced Maze Rules](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Advanced-Maze-Rules)\
 [Custom Frequency Categories](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Custom-Frequency-Categories)\
-[Terrain Blending](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Terrain-Blending)\
-[Spawn Structures](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Spawn-Structures)\
 [Transformers](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Transformers)\
 [World Scripts](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/World-Scripts)\
 [Performance Through Dynamic Structures](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Performance-Through-Dynamic-Structures)\
