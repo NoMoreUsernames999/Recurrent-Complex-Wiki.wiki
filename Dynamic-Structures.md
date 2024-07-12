@@ -53,4 +53,4 @@ This method could even be combined with one of the above ones to make each segme
 
 # Examples 
 
-For examples of creating some of the dynamic structures listed in this page, go [here (fill in link)]().
+For examples of creating some of the dynamic structures listed in this page, go [here](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Dynamic-Structures:-Castle,-Space-Station,-Crashed-Ship).
