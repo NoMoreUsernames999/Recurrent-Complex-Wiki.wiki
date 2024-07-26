@@ -74,7 +74,7 @@ And that's it, your maze is set up.
 
 # Connection Rules And Conditions
 
-#### Connectors:
+### Connectors:
 
 Now that we get how to make a basic maze, you might be wondering: "What if I want specific maze components to only generate next to other specific maze components? How do I have more control over my maze?" And the answer to that is: Connectors. You may have noticed all the 'connector" and "default connector" boxes in the maze script block window and the export window of maze component structures. These are additional generation logic for fine tuning which rooms are able to connect to each-other.
 
@@ -82,7 +82,7 @@ If you edit a maze component and look at its menu, you'll notice that the main m
 
 If you want to get even more specific, the menu for specifying exits when exporting rooms also has a "connectors" field to define connections for sides in the room structure. Maze script blocks can also set sides connections for things like its exit points to always force certain rooms to generate as exits. so instead of telling a room to be universally germophobic to other rooms which don't match it, you can tell it to be *selectively* germophobic. Each exit can have a connector defined separately, giving each exit of a room a different rule set. E.g your North facing exit could be "EntryOne," and your East facing exit could be "EntryTwo." This will force the North facing exit to only connect to the specific face of other rooms which have the EntryOne connector tag, and the East facing exit to only connect to EntryTwo tags (those other rooms can also have mixed tags, allowing you to more or less specify general orientations/ room sequences in your mazes). Be careful going too overboard with this though, as it may result in a dead end maze or even a crash if an invalid combination of connector tags and room shapes makes it impossible to create a path between your maze exits.    
 
-#### Gendered Connectors:
+### Gendered Connectors:
 
 The last logic feature of these connection tags is "gendered rules." If you don't know, gendered attachments are a circuitry concept of two objects fitting together because of opposite shapes, more or less. They are given the labels "hermaphrodite, male, and female." An example would be an electrical cable being a "male" connection, and the wall socket being the "female" connection (yes, hur hur, very lewd). Male and female connections will attach to their opposites, but not themselves. Hermaphrodites will connect to anything, and are the default logic state of connection tags (e.g simply specifying two "Wall" tags means they will connect to each other in any combination). You can change to a gendered tag by prefixing your connection tag with "gender:". For example: "Male:Wall" will connect to "Female:Wall" and plain "Wall" tags, but will not connect to another "Male:Wall." An example use of this would be having a labyrinth with a good treasure room that you always want to surround with trapped rooms. You would give every exit on the treasure room something like a "Male:Loot" tag, and one exit on some trap rooms the "Female:Loot" tag. The other exits for those trap rooms could then be the default connector used for the rest of the maze or whatever else you're doing (or even a connector that forced another trap room and *then* the default rooms, so that you have to go through a long room of traps to get the loot! Pay attention to maze size though as this will create a large X of rooms in your maze).
 
