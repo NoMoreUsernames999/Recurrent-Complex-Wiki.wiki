@@ -35,7 +35,8 @@
 [Transformers](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Transformers)\
 [World Scripts](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/World-Scripts)\
 [Performance Through Dynamic Structures](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Performance-Through-Dynamic-Structures)\
-[Custom NPC Through RC](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Custom-NPC-Through-RC)
+[Custom NPC Through RC](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Custom-NPC-Through-RC)\
+[Avoiding Cascading Chunk Generation](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Avoiding-cascading-chunk-generation)
 
 ## Examples
 
