@@ -11,7 +11,7 @@ Still, a few quality features can still cause cascading chunk generation. If you
   - Enabling the config option `avoidPlacerChunkGeneration`, which will worsen the quality of placers.
   - Using only placers that do not check the surrounding world, such as by avoiding the 'average surface' ray. This means the structure will _ignore_ the terrain and just pick a spot.
 - The default structure [Transformer](https://github.com/NoMoreUsernames999/Recurrent-Complex-Wiki/wiki/Transformers) includes an `Ensure` transformer. This transformer will check the structure for any 'oddities' before actually generating, cancelling if it deems the area unfit. 
-  - You can avoid this by editing the default transformer `structure.rcmt` (via the transformers GUI) and deleting this `Ensure` transformer.
+  - You can avoid this by editing the default transformer (`structure.rcmt`), via the transformers GUI, deleting this `Ensure` transformer, and then re-saving as a present named `structures`.
 
 ## Other ways to address the issue
 
